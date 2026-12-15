@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://darshnoor30.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-56E7FF?style=for-the-badge&labelColor=081521" alt="Portfolio" /></a>
-  <a href="https://github.com/darshnoor30/SentinelScan"><img src="https://img.shields.io/badge/FLAGSHIP-SentinelScan-8B7CFF?style=for-the-badge&labelColor=081521" alt="SentinelScan" /></a>
+  <a href="https://github.com/darshnoor30/SentinelX"><img src="https://img.shields.io/badge/FLAGSHIP-SentinelX-8B7CFF?style=for-the-badge&labelColor=081521" alt="SentinelX" /></a>
   <a href="https://github.com/darshnoor30/SentinelNet"><img src="https://img.shields.io/badge/SOC_PROJECT-SentinelNet-47F0A5?style=for-the-badge&labelColor=081521" alt="SentinelNet" /></a>
 </p>
 
 ## Security engineering, from signal to decision
 
-I'm **Darshnoor Kaur**, a Computer Science Engineering student building defensive-security systems that are practical, explainable, and designed for analysts—not just demos.
+I'm **Darshnoor Kaur**, a Computer Science and Engineering student building defensive-security systems that are practical, explainable, and designed for analysts—not just demos.
 
 My work sits at the intersection of **SOC operations, network security, phishing detection, machine learning, threat intelligence, and secure backend engineering**. I enjoy turning raw security signals into clear risk decisions and interfaces people can actually use.
 
@@ -22,40 +22,15 @@ observe → enrich → detect → explain → prioritize → defend
 
 ## Featured security work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛰️ SentinelScan</h3>
-      <p><strong>AI-powered phishing URL detection platform</strong></p>
-      <p>End-to-end React + FastAPI security platform combining 31 engineered URL/domain features, Random Forest classification, SSL/DNS/WHOIS analysis, explainable risk scoring, scan analytics, 18 deterministic tests, CI, and Docker support.</p>
-      <p><code>React</code> <code>FastAPI</code> <code>Machine Learning</code> <code>Pytest</code> <code>Docker</code></p>
-      <a href="https://github.com/darshnoor30/SentinelScan"><strong>Explore the flagship project →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ SentinelNet</h3>
-      <p><strong>Explainable network detection and SOC console</strong></p>
-      <p>Scapy-based packet-metadata pipeline with typed service rules, rolling-window port-scan detection, normalized alerts, analyst filters, severity analytics, a priority queue, safe demo data, 17 tests, and two-version CI.</p>
-      <p><code>Python</code> <code>Scapy</code> <code>Streamlit</code> <code>Plotly</code> <code>Pytest</code></p>
-      <a href="https://github.com/darshnoor30/SentinelNet"><strong>Open the SOC project →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Cybersecurity Portfolio</h3>
-      <p><strong>Interactive project and experience showcase</strong></p>
-      <p>Responsive GitHub Pages portfolio presenting verified security case studies, technical skills, credentials, and a downloadable résumé with accessible navigation, reduced-motion support, and build CI.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Vite</code> <code>GitHub Actions</code></p>
-      <a href="https://darshnoor30.github.io/"><strong>Visit the live portfolio →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎣 Phishing Email Detector</h3>
-      <p><strong>Transparent rule-based phishing analysis</strong></p>
-      <p>An offline, explainable engine that weights social-engineering language and URL heuristics, reports evidence and next steps, and offers CLI plus Tkinter interfaces with a 10-test, 90% coverage gate.</p>
-      <p><code>Python</code> <code>Tkinter</code> <code>Pytest</code> <code>GitHub Actions</code></p>
-      <a href="https://github.com/darshnoor30/phishing-email-detector"><strong>View the foundation project →</strong></a>
-    </td>
-  </tr>
-</table>
+| Project | Focus | Engineering evidence |
+|---|---|---|
+| [SentinelX](https://github.com/darshnoor30/SentinelX) | Flagship · Evidence-first security investigation | FastAPI and Next.js workbench with evidence provenance, competing hypotheses, detection regression, statistical ML experiments and reviewed model lifecycle. Repository reports 249 backend tests, 15 browser workflows and 62,403 real-log source units processed. Independent detection benchmarking and public deployment acceptance remain open. |
+| [SentinelScan](https://github.com/darshnoor30/SentinelScan) | Applied ML · Phishing intelligence | React and FastAPI URL analysis with 31 engineered features, Random Forest, threat intelligence and explainable risk scoring. Dataset-specific evaluation is not a real-world accuracy guarantee. |
+| [Vajra-Sentinel](https://github.com/darshnoor30/Vajra-Sentinel) | Detection engineering · Safe response | Suricata EVE normalization, hybrid detection, incident correlation and reversible containment with dry-run default. Model-only alerts cannot authorize blocking. |
+| [AegisScan](https://github.com/darshnoor30/AegisScan) | Attack-surface management | Authorized asynchronous TCP discovery, evidence-ranked service identification, baseline drift and structured reports. |
+| [FirewallGuard](https://github.com/darshnoor30/FirewallGuard) | Configuration assurance | JSON and iptables-save auditing, evidence-backed findings, conservative shadowing checks and report exports. |
+| [SentinelNet](https://github.com/darshnoor30/SentinelNet) | Network monitoring | Scapy packet metadata, rolling-window detections, analyst dashboard and synthetic demo. |
+| [phishing-email-detector](https://github.com/darshnoor30/phishing-email-detector) | Security fundamentals | Offline rule-based email analysis with CLI and Tkinter interfaces. |
 
 ## Technical arsenal
 
