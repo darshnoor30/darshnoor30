@@ -3,36 +3,30 @@
 </div>
 
 <p align="center">
-  <a href="https://darshnoor30.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-56E7FF?style=for-the-badge&labelColor=081521" alt="Portfolio" /></a>
-  <a href="https://github.com/darshnoor30/SentinelX"><img src="https://img.shields.io/badge/FLAGSHIP-SentinelX-8B7CFF?style=for-the-badge&labelColor=081521" alt="SentinelX" /></a>
-  <a href="https://github.com/darshnoor30/SentinelNet"><img src="https://img.shields.io/badge/SOC_PROJECT-SentinelNet-47F0A5?style=for-the-badge&labelColor=081521" alt="SentinelNet" /></a>
+  <a href="https://darshnoor30.github.io/TrustGuard-AI/"><strong>Try TrustGuard AI</strong></a> ·
+  <a href="https://darshnoor30.github.io/Darshnoor_Kaur_Resume.pdf">Résumé (PDF)</a> ·
+  <a href="https://darshnoor30.github.io/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/darshnoor-kaur-46aab0308/">LinkedIn</a>
 </p>
 
-## Security engineering, from signal to decision
+## AI security and detection engineering
 
-I'm **Darshnoor Kaur**, a Computer Science and Engineering student building defensive-security systems that are practical, explainable, and designed for analysts—not just demos.
+I'm **Darshnoor Kaur**, a Computer Science and Engineering undergraduate at Amity University Punjab, graduating in September 2028. I build systems that check what AI agents can do and help security analysts trace decisions back to evidence. I'm looking for internships in AI security, detection engineering and security operations.
 
-My work sits at the intersection of **SOC operations, network security, phishing detection, machine learning, threat intelligence, and secure backend engineering**. I enjoy turning raw security signals into clear risk decisions and interfaces people can actually use.
-
-```text
-observe → enrich → detect → explain → prioritize → defend
-```
-
-> Open to cybersecurity, SOC, network-security, and security-engineering internship opportunities.
+**What happens when an AI agent changes a support request into a maintenance ticket?** In [TrustGuard AI](https://github.com/darshnoor30/TrustGuard-AI), the gateway checks the entire plan before the first tool runs. [Open the 30-second tour](https://darshnoor30.github.io/TrustGuard-AI/) to see why granting both tools still leaves a ticket waiting for approval. The lab replays recorded SQLite results in your browser.
 
 ## Featured security work
 
 | Project | Focus | Engineering evidence |
 |---|---|---|
-| [SentinelX](https://github.com/darshnoor30/SentinelX) | Flagship · Evidence-first security investigation | FastAPI and Next.js workbench with evidence provenance, competing hypotheses, detection regression, statistical ML experiments and reviewed model lifecycle. Repository reports 249 backend tests, 15 browser workflows and 62,403 real-log source units processed. Independent detection benchmarking and public deployment acceptance remain open. |
-| [SentinelScan](https://github.com/darshnoor30/SentinelScan) | Applied ML · Phishing intelligence | React and FastAPI URL analysis with 31 engineered features, Random Forest, threat intelligence and explainable risk scoring. Dataset-specific evaluation is not a real-world accuracy guarantee. |
-| [Vajra-Sentinel](https://github.com/darshnoor30/Vajra-Sentinel) | Detection engineering · Safe response | Suricata EVE normalization, hybrid detection, incident correlation and reversible containment with dry-run default. Model-only alerts cannot authorize blocking. |
-| [AegisScan](https://github.com/darshnoor30/AegisScan) | Attack-surface management | Authorized asynchronous TCP discovery, evidence-ranked service identification, baseline drift and structured reports. |
-| [FirewallGuard](https://github.com/darshnoor30/FirewallGuard) | Configuration assurance | JSON and iptables-save auditing, evidence-backed findings, conservative shadowing checks and report exports. |
-| [SentinelNet](https://github.com/darshnoor30/SentinelNet) | Network monitoring | Scapy packet metadata, rolling-window detections, analyst dashboard and synthetic demo. |
-| [phishing-email-detector](https://github.com/darshnoor30/phishing-email-detector) | Security fundamentals | Offline rule-based email analysis with CLI and Tkinter interfaces. |
+| [TrustGuard AI](https://github.com/darshnoor30/TrustGuard-AI) | AI agent authorization | Checked 120 combinations of permissions and proposed plans. Retrying each request with the same ID caused zero extra tool dispatches. [Interactive lab](https://darshnoor30.github.io/TrustGuard-AI/) · [218 Python tests](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51816138324) |
+| [SentinelX](https://github.com/darshnoor30/SentinelX) | Security investigation | Traced findings to their source records. Of 62,403 records across five datasets, 60,946 were accepted and 1,457 retained a rejection reason. [249 backend tests and 15 browser workflows](https://github.com/darshnoor30/SentinelX/blob/main/docs/HOSTED_VALIDATION.md) |
+| [Vajra Sentinel](https://github.com/darshnoor30/Vajra-Sentinel) | Incident response | Correlated Suricata alerts and added time-limited nftables blocks. A model alert alone cannot authorize containment. Verified with 38 tests and 90.4% coverage. |
+| [FirewallGuard](https://github.com/darshnoor30/FirewallGuard) | Firewall policy auditing | Checked JSON and iptables-save rules for exposed services, duplicate rules and shadowing. Added 44 tests with 91% line coverage across audit, alignment and reporting modules. |
 
-## Technical arsenal
+More projects · [SentinelScan](https://github.com/darshnoor30/SentinelScan) · [AegisScan](https://github.com/darshnoor30/AegisScan) · [SentinelNet](https://github.com/darshnoor30/SentinelNet) · [Phishing Email Detector](https://github.com/darshnoor30/phishing-email-detector)
+
+## Technical skills
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -73,7 +67,7 @@ observe → enrich → detect → explain → prioritize → defend
 - Deepening practical **SOC analysis, network defense, and incident triage**
 - Building **explainable AI for phishing and threat detection**
 - Strengthening **cloud, API, database, testing, and deployment** foundations
-- Turning academic learning into recruiter-verifiable engineering projects
+- Evaluating how prompt injection detectors perform across datasets and languages
 
 ## Learning and credentials
 
@@ -87,5 +81,5 @@ observe → enrich → detect → explain → prioritize → defend
   &nbsp;•&nbsp;
   <a href="https://github.com/darshnoor30?tab=repositories">Repositories</a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/darshnoor30/darshnoor30.github.io/blob/main/Darshnoor_Kaur_Resume.pdf">Résumé</a>
+  <a href="https://darshnoor30.github.io/Darshnoor_Kaur_Resume.pdf">Résumé</a>
 </div>
